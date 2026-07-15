@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahyar Lasemi Imeni | Hydrogen & Renewable Energy Systems Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        /* ---------- RESET & BASE ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #eef2ef;
+            color: #182a2c;
+            line-height: 1.6;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: #f6f4ee;
+            border-radius: 12px;
+            box-shadow: 0 25px 50px -20px rgba(11, 46, 53, 0.35);
+            overflow: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ---------- HEADER / NAV ---------- */
+        header {
+            background: #0b2e35;
+            padding: 1.2rem 2.6rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            border-bottom: 2px solid #2f8fd1;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: #7fc4ec;
+        }
+
+        nav {
+            display: flex;
+            gap: 1.8rem;
+            font-weight: 500;
+            font-size: 0.85rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #dbe9ec;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #7fc4ec;
+        }
+
+        /* ---------- HERO ---------- */
+        .hero {
+            background: linear-gradient(160deg, #0b2e35 0%, #0e3a41 100%);
+            color: #eef6f8;
+            padding: 2.8rem 2.6rem 2.2rem 2.6rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(circle 3px at 92% 18%, rgba(127, 196, 236, 0.55) 98%, transparent 100%),
+                radial-gradient(circle 3px at 78% 62%, rgba(217, 138, 61, 0.5) 98%, transparent 100%),
+                radial-gradient(circle 3px at 96% 78%, rgba(127, 196, 236, 0.4) 98%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #7fc4ec;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+            flex-shrink: 0;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .hero-text h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+        }
+
+        .hero-role {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+            color: #7fc4ec;
+            text-transform: uppercase;
+            margin-top: 0.3rem;
+        }
+
+        .hero-tagline {
+            font-size: 0.98rem;
+            color: #dbe9ec;
+            max-width: 680px;
+            margin-top: 0.7rem;
+            line-height: 1.6;
+        }
+
+        .hero-tagline strong {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .hero-contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem 2rem;
+            margin-top: 1.4rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(127, 196, 236, 0.25);
+            font-size: 0.78rem;
+        }
+
+        .hero-contact a {
+            color: #dbeef8;
+            transition: color 0.3s;
+        }
+
+        .hero-contact a:hover {
+            color: #7fc4ec;
+        }
+
+        .hero-contact i {
+            color: #d98a3d;
+            width: 16px;
+            margin-right: 5px;
+        }
+
+        /* ---------- MAIN GRID (2-column) ---------- */
+        .grid {
+            display: grid;
+            grid-template-columns: 32% 68%;
+        }
+
+        /* ---------- SIDEBAR (RAIL) ---------- */
+        .sidebar {
+            background: #0e2226;
+            color: #e8f1f2;
+            padding: 2rem 1.7rem;
+        }
+
+        .sidebar-title {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 1.2px;
+            color: #7fc4ec;
+            text-transform: uppercase;
+            margin: 1.8rem 0 0.9rem 0;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid rgba(127, 196, 236, 0.22);
+        }
+
+        .sidebar-title:first-child {
+            margin-top: 0;
+        }
+
+        /* Skill rows with tiers */
+        .skill-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.6rem;
+            font-size: 0.78rem;
+            margin-bottom: 0.7rem;
+            color: #d7e6e8;
+            line-height: 1.35;
+        }
+
+        .skill-row .skill-evidence {
+            font-size: 0.63rem;
+            color: #93b3b8;
+            display: block;
+            margin-top: 1px;
+        }
+
+        .tier {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.6rem;
+            font-weight: 600;
+            padding: 0.1rem 0.55rem;
+            border-radius: 20px;
+            white-space: nowrap;
+            letter-spacing: 0.3px;
+            flex-shrink: 0;
+        }
+
+        .tier-advanced {
+            background: rgba(217, 138, 61, 0.22);
+            color: #d98a3d;
+            border: 1px solid rgba(217, 138, 61, 0.5);
+        }
+        .tier-proficient {
+            background: rgba(127, 196, 236, 0.16);
+            color: #7fc4ec;
+            border: 1px solid rgba(127, 196, 236, 0.4);
+        }
+        .tier-familiar {
+            background: rgba(255, 255, 255, 0.06);
+            color: #a9c2c5;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .badge {
+            display: inline-block;
+            margin: 0.2rem 0.25rem 0.2rem 0;
+            padding: 0.2rem 0.7rem;
+            border-radius: 3px;
+            background: rgba(127, 196, 236, 0.1);
+            border: 1px solid rgba(127, 196, 236, 0.35);
+            color: #dcf0f8;
+            font-size: 0.68rem;
+            font-weight: 500;
+        }
+
+        .sidebar-item {
+            display: flex;
+            gap: 0.6rem;
+            align-items: flex-start;
+            font-size: 0.78rem;
+            margin-bottom: 0.5rem;
+            color: #d7e6e8;
+        }
+
+        .sidebar-item i {
+            color: #d98a3d;
+            width: 16px;
+            margin-top: 2px;
+        }
+
+        .honor {
+            font-size: 0.78rem;
+            margin-bottom: 0.6rem;
+            padding-left: 0.9rem;
+            border-left: 2px solid #d98a3d;
+            color: #e3eef0;
+        }
+
+        .honor b {
+            color: #fff;
+            display: block;
+            font-size: 0.8rem;
+        }
+
+        .sidebar-footnote {
+            margin-top: 1.8rem;
+            padding-top: 0.9rem;
+            border-top: 1px solid rgba(127, 196, 236, 0.2);
+            font-size: 0.67rem;
+            color: #9fc0c6;
+            font-style: italic;
+        }
+
+        /* ---------- MAIN CONTENT ---------- */
+        .main {
+            background: #f6f4ee;
+            padding: 2rem 2.3rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: baseline;
+            gap: 0.6rem;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #0b2e35;
+            margin-bottom: 1rem;
+        }
+
+        .section-header i {
+            color: #2f8fd1;
+            font-size: 1.05rem;
+        }
+
+        .section-header::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: repeating-linear-gradient(to right, #d8ddd6 0 5px, transparent 5px 9px);
+            margin-left: 0.4rem;
+        }
+
+        /* Profile box */
+        .profile-box {
+            background: #ffffff;
+            border: 1px solid #d8ddd6;
+            border-left: 4px solid #2f8fd1;
+            border-radius: 6px;
+            padding: 1.1rem 1.3rem;
+            font-size: 0.9rem;
+            color: #33484a;
+        }
+
+        .pillars {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .pillar {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.65rem;
+            font-weight: 500;
+            background: #e9eeee;
+            color: #0b2e35;
+            padding: 0.25rem 0.65rem;
+            border-radius: 3px;
+            border: 1px solid #d8ddd6;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        /* Cards */
+        .card {
+            border-left: 3px solid #2f8fd1;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .card-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.5rem;
+        }
+
+        .card-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 0.98rem;
+            color: #0b2e35;
+        }
+
+        .card-sub {
+            font-size: 0.82rem;
+            color: #5a6b6c;
+            font-weight: 500;
+        }
+
+        .card-date {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.65rem;
+            font-weight: 600;
+            background: #e9eeee;
+            color: #0b2e35;
+            padding: 0.1rem 0.6rem;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+
+        .card-note {
+            margin-top: 0.5rem;
+            background: #e9eeee;
+            border-radius: 4px;
+            padding: 0.6rem 0.8rem;
+            font-size: 0.82rem;
+            color: #33484a;
+        }
+
+        .card ul {
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+
+        .card ul li {
+            position: relative;
+            padding-left: 1rem;
+            font-size: 0.82rem;
+            color: #33484a;
+            margin-bottom: 0.3rem;
+            line-height: 1.5;
+        }
+
+        .card ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.55em;
+            width: 5px;
+            height: 5px;
+            background: #d98a3d;
+            border-radius: 50%;
+        }
+
+        /* Publications */
+        .pub {
+            background: #ffffff;
+            border: 1px solid #d8ddd6;
+            border-radius: 6px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .pub-title {
+            font-weight: 600;
+            font-size: 0.83rem;
+            color: #0b2e35;
+            line-height: 1.4;
+        }
+
+        .pub-title em {
+            font-style: italic;
+        }
+
+        .pub-desc {
+            font-size: 0.74rem;
+            color: #5a6b6c;
+            margin-top: 0.25rem;
+        }
+
+        /* Tags */
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tag {
+            font-size: 0.7rem;
+            font-weight: 500;
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            background: #e9eeee;
+            color: #0b2e35;
+            border: 1px solid #d8ddd6;
+        }
+
+        .tag i {
+            margin-right: 4px;
+            color: #2f8fd1;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background: #0b2e35;
+            color: #9fc0c6;
+            text-align: center;
+            padding: 1.8rem 2rem;
+            border-top: 2px solid #2f8fd1;
+            font-size: 0.85rem;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 1.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-social a {
+            color: #dbe9ec;
+            font-size: 1.3rem;
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            color: #7fc4ec;
+            transform: translateY(-3px);
+        }
+
+        .footer-heart {
+            color: #d98a3d;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 820px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+                padding: 1rem 1.5rem;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 1rem 1.5rem;
+            }
+
+            .hero {
+                padding: 2rem 1.5rem;
+            }
+
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-contact {
+                justify-content: center;
+            }
+
+            .main {
+                padding: 1.5rem;
+            }
+
+            .sidebar {
+                padding: 1.5rem;
+            }
+
+            .card-top {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 0.5rem;
+            }
+
+            .hero-text h1 {
+                font-size: 1.6rem;
+            }
+
+            .hero-avatar {
+                width: 90px;
+                height: 90px;
+            }
+
+            .section-header {
+                font-size: 1.1rem;
+            }
+
+            .profile-box {
+                padding: 0.8rem;
+            }
+        }
+
+        /* ---------- PRINT ---------- */
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+            header,
+            footer {
+                display: none;
+            }
+            .grid {
+                grid-template-columns: 30% 70%;
+            }
+            .sidebar {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .hero {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .card,
+            .pub {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER ===== -->
+        <header>
+            <div class="logo">&lt;Mahyar<span>Lasemi</span>&gt;</div>
+            <nav>
+                <a href="#profile">Profile</a>
+                <a href="#education">Education</a>
+                <a href="#experience">Experience</a>
+                <a href="#publications">Publications</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <img src="https://i.ibb.co/939hh39J/Chat-GPT-Image-Jul-9-2026-06-23-28-AM.png" alt="Mahyar Lasemi Imeni" class="hero-avatar" />
+                <div class="hero-text">
+                    <h1>Mahyar Lasemi Imeni</h1>
+                    <div class="hero-role">Hydrogen &amp; Renewable Energy Systems Engineer · Operation &amp; Optimization</div>
+                    <p class="hero-tagline">
+                        Academic researcher applying rigorous <strong>optimization and system modeling</strong> — built through hydrogen and renewable energy research — to real-world <strong>hydrogen production and power system operation</strong> challenges.
+                    </p>
+                    <div class="hero-contact">
+                        <span><i class="fas fa-map-marker-alt"></i>Babol, Mazandaran, Iran</span>
+                        <span><i class="fas fa-phone-alt"></i>+98 939 577 2904</span>
+                        <span><i class="fas fa-envelope"></i><a href="mailto:Mahyar.lasemi@gmail.com">Mahyar.lasemi@gmail.com</a></span>
+                        <span><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/mahyar-lasemi-396813220/" target="_blank">LinkedIn</a></span>
+                        <span><i class="fab fa-researchgate"></i><a href="https://www.researchgate.net/profile/Mahyar-Lasemi" target="_blank">ResearchGate</a></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GRID ===== -->
+        <div class="grid">
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+
+                <div class="sidebar-title">Core Expertise</div>
+
+                <div class="skill-row">
+                    <span>Multi-energy hub optimization <span class="skill-evidence">MSc thesis · 3 publications</span></span>
+                    <span class="tier tier-advanced">ADVANCED</span>
+                </div>
+                <div class="skill-row">
+                    <span>Stochastic / robust optimization <span class="skill-evidence">Core thesis methodology</span></span>
+                    <span class="tier tier-advanced">ADVANCED</span>
+                </div>
+                <div class="skill-row">
+                    <span>Electrolyzer &amp; fuel cell technology analysis <span class="skill-evidence">Comparative thesis chapter</span></span>
+                    <span class="tier tier-proficient">PROFICIENT</span>
+                </div>
+                <div class="skill-row">
+                    <span>Renewable energy integration modeling <span class="skill-evidence">Thesis + publications</span></span>
+                    <span class="tier tier-proficient">PROFICIENT</span>
+                </div>
+                <div class="skill-row">
+                    <span>Power system analysis <span class="skill-evidence">BSc coursework + TA experience</span></span>
+                    <span class="tier tier-proficient">PROFICIENT</span>
+                </div>
+                <div class="skill-row">
+                    <span>Machine learning fundamentals <span class="skill-evidence">Coursework — image classification</span></span>
+                    <span class="tier tier-familiar">FAMILIAR</span>
+                </div>
+
+                <div class="sidebar-title">General Skills</div>
+                <span class="badge"><i class="fas fa-comments"></i> Communication</span>
+                <span class="badge"><i class="fas fa-people-group"></i> Teamwork &amp; group work</span>
+                <span class="badge"><i class="fas fa-chalkboard-user"></i> Lecturing &amp; presenting</span>
+                <span class="badge"><i class="fas fa-fire"></i> Enthusiasm &amp; drive</span>
+                <span class="badge"><i class="fas fa-lightbulb"></i> Problem-solving</span>
+                <span class="badge"><i class="fas fa-clock"></i> Time management</span>
+                <span class="badge"><i class="fas fa-arrows-rotate"></i> Adaptability</span>
+                <span class="badge"><i class="fas fa-graduation-cap"></i> Mentoring</span>
+
+                <div class="sidebar-title">Languages</div>
+                <div class="sidebar-item"><i class="fas fa-comment-dots"></i><span>Persian — Native</span></div>
+                <div class="sidebar-item"><i class="fas fa-comment-dots"></i><span>English — Professional working proficiency</span></div>
+                <div class="sidebar-item"><i class="fas fa-book-reader"></i><span>IELTS Academic — preparing, exam scheduled within 2026</span></div>
+
+                <div class="sidebar-title">Toolchain</div>
+                <div class="skill-row"><span>Python &amp; Pyomo <span class="skill-evidence">Daily use — thesis built in Python</span></span><span class="tier tier-advanced">ADVANCED</span></div>
+                <div class="skill-row"><span>GAMS <span class="skill-evidence">~10 yrs — rewrote thesis model independently</span></span><span class="tier tier-proficient">PROFICIENT</span></div>
+                <div class="skill-row"><span>MATLAB / Simulink <span class="skill-evidence">~10 yrs experience</span></span><span class="tier tier-proficient">PROFICIENT</span></div>
+                <div class="skill-row"><span>PSS®E / DIgSILENT / OpenDSS <span class="skill-evidence">Coursework &amp; academic use</span></span><span class="tier tier-familiar">FAMILIAR</span></div>
+                <div class="skill-row"><span>TensorFlow <span class="skill-evidence">One course — image classification</span></span><span class="tier tier-familiar">FAMILIAR</span></div>
+                <span class="badge"><i class="fab fa-git-alt"></i> Git / Linux</span>
+
+                <div class="sidebar-title">Honors</div>
+                <div class="honor"><b>High Score Thesis</b>Shahid Beheshti University, 2023</div>
+                <div class="honor"><b>1st Rank Undergraduate</b>MUT, 2020</div>
+
+                <div class="sidebar-footnote"><i class="fas fa-brain"></i> IEEE Member · ML coursework (TensorFlow, image classification)</div>
+
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <main class="main">
+
+                <!-- PROFILE -->
+                <section class="section" id="profile">
+                    <div class="section-header"><i class="fas fa-bolt"></i>Professional Profile</div>
+                    <div class="profile-box">
+                        Energy systems researcher whose academic work centers on <strong>hydrogen production technology</strong> (electrolyzers and fuel cells), <strong>renewable energy integration</strong>, and the <strong>optimization of multi-energy system operation</strong>. My M.Sc. thesis and peer-reviewed publications model how hydrogen-based energy hubs should be scheduled and operated under renewable-supply uncertainty — the same planning and operational problems industrial hydrogen and power-system operators face daily. I'm now looking to bring that modeling and optimization depth from the research bench to industry, and to build the practical, facility-level experience alongside it.
+                        <div class="pillars">
+                            <span class="pillar">HYDROGEN TECHNOLOGY MODELING</span>
+                            <span class="pillar">RENEWABLE INTEGRATION</span>
+                            <span class="pillar">SYSTEM OPERATION &amp; OPTIMIZATION</span>
+                            <span class="pillar">UNCERTAINTY QUANTIFICATION</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EDUCATION -->
+                <section class="section" id="education">
+                    <div class="section-header"><i class="fas fa-graduation-cap"></i>Education</div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">M.Sc. Electrical Engineering</span>
+                            <span class="card-date">2020 – 2023</span>
+                        </div>
+                        <div class="card-sub">Shahid Beheshti University, Tehran · GPA Top 5%</div>
+                        <div class="card-note">
+                            <b>Thesis:</b> Optimal Operation of Energy Hub with Hydrogen &amp; Renewables Uncertainty — a stochastic framework coupling electrolyzer scheduling with wind/solar variability to minimize operating cost under uncertainty, including a comparative technical analysis of different electrolyzer and fuel cell technologies.<br />
+                            <span style="color:#2f8fd1; font-size:0.75rem;"><i class="fas fa-trophy"></i> Best Thesis Award · Published in <em>Energies (Q2)</em> &amp; IEEE ICTEM</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">B.Sc. Electrical Engineering</span>
+                            <span class="card-date">2016 – 2020</span>
+                        </div>
+                        <div class="card-sub">Mazandaran University of Science and Technology · 1st in Class</div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">Machine Learning Coursework (IEEE)</span>
+                            <span class="card-date">2021</span>
+                        </div>
+                        <div class="card-sub">Image classification with TensorFlow — general ML fundamentals, not energy-specific</div>
+                    </div>
+                </section>
+
+                <!-- EXPERIENCE -->
+                <section class="section" id="experience">
+                    <div class="section-header"><i class="fas fa-flask"></i>Research &amp; Teaching Experience</div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">Ongoing Technical Collaboration</span>
+                            <span class="card-date">2023 – Present</span>
+                        </div>
+                        <div class="card-sub">Informal support for graduate students of my former B.Sc. supervisor</div>
+                        <ul>
+                            <li>Continue to advise on modeling and optimization problems in current master's students' theses, on an informal, unpaid basis.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">Lecturer — Optimization with Python / Pyomo</span>
+                            <span class="card-date">2021 – 2022</span>
+                        </div>
+                        <div class="card-sub">Shahid Beheshti University &amp; Shahid Rajaee University</div>
+                        <ul>
+                            <li>Designed and delivered a hands-on optimization curriculum (LP, MILP, stochastic programming) built around real energy-hub and hydrogen-scheduling case studies.</li>
+                            <li>Translated complex mathematical programming concepts into applied Python/Pyomo labs for graduate students.</li>
+                            <li>Mentored students in formulating and solving energy system operation problems from scratch.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">Research Assistant — Power System Analysis, Electrical Circuits I &amp; II, Electrical Machines I</span>
+                            <span class="card-date">2018 – 2020</span>
+                        </div>
+                        <div class="card-sub">Mazandaran University of Science and Technology</div>
+                        <ul>
+                            <li>Supported course delivery and hands-on lab sessions across three core electrical engineering courses.</li>
+                            <li>Assisted faculty with lab setup, troubleshooting, grading, and exam preparation.</li>
+                            <li>Reinforced student understanding of power system fundamentals through supplementary problem sets and office hours.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-top">
+                            <span class="card-title">Technical Site Visit — Shahid Salimi Combined-Cycle Power Plant</span>
+                            <span class="card-date">B.Sc.</span>
+                        </div>
+                        <ul>
+                            <li>University-organized site visit observing real-world generation and control operations at a combined-cycle plant.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- PUBLICATIONS -->
+                <section class="section" id="publications">
+                    <div class="section-header"><i class="fas fa-book-open"></i>Selected Publications</div>
+
+                    <div class="pub">
+                        <div class="pub-title">Imeni, M.L. et al. (2023). Optimal scheduling of a hydrogen-based energy hub considering a stochastic multi-attribute decision-making approach. <em>Energies</em>, 16(2), 631.</div>
+                        <div class="pub-desc">Stochastic framework for multi-carrier hydrogen hubs achieving a 23% cost reduction.</div>
+                    </div>
+
+                    <div class="pub">
+                        <div class="pub-title">Salmani, Z., Imeni, M.L. et al. (2024). A cost-emission based scheme for residential energy hub management considering comfortable lifestyle and responsible demand. <em>Smart Science</em>.</div>
+                        <div class="pub-desc">Stochastic optimization and demand response maximizing renewables penetration.</div>
+                    </div>
+
+                    <div class="pub">
+                        <div class="pub-title">Imeni, M.L. et al. (2023). Pave the way for hydrogen-ready smart energy hubs in deep renewable energy system. <em>IEEE ICTEM</em>.</div>
+                        <div class="pub-desc">Agent-based modeling for DER coordination &amp; hydrogen integration.</div>
+                    </div>
+                </section>
+
+                <!-- COMPETENCIES -->
+                <section class="section" id="skills">
+                    <div class="section-header"><i class="fas fa-cogs"></i>Competencies &amp; Methodologies</div>
+                    <div class="tag-row">
+                        <span class="tag"><i class="fas fa-water"></i> Electrolyzer &amp; fuel cell technology</span>
+                        <span class="tag"><i class="fas fa-solar-panel"></i> Renewable-hydrogen coupling</span>
+                        <span class="tag"><i class="fas fa-charging-station"></i> Balancing mechanisms</span>
+                        <span class="tag"><i class="fas fa-chart-pie"></i> Pareto frontier</span>
+                        <span class="tag"><i class="fas fa-shield-alt"></i> Robust optimization</span>
+                        <span class="tag"><i class="fas fa-dice-d6"></i> Monte Carlo / scenario reduction</span>
+                    </div>
+                </section>
+
+                <!-- CONTACT (optional extra) -->
+                <section class="section" id="contact" style="margin-top: 0.5rem;">
+                    <div class="section-header"><i class="fas fa-paper-plane"></i>Get In Touch</div>
+                    <div style="background:#fff; border:1px solid #d8ddd6; border-radius:6px; padding:1.2rem 1.5rem;">
+                        <p style="font-size:0.9rem; color:#33484a; margin-bottom:0.8rem;">
+                            I'm open to research collaborations, industry roles in hydrogen &amp; energy systems, or just a technical chat.
+                        </p>
+                        <div style="display:flex; flex-wrap:wrap; gap:1.2rem 2rem; font-size:0.85rem;">
+                            <span><i class="fas fa-envelope" style="color:#2f8fd1; width:18px;"></i> <a href="mailto:Mahyar.lasemi@gmail.com" style="color:#0b2e35; font-weight:500;">Mahyar.lasemi@gmail.com</a></span>
+                            <span><i class="fas fa-phone-alt" style="color:#2f8fd1; width:18px;"></i> +98 939 577 2904</span>
+                            <span><i class="fab fa-linkedin" style="color:#2f8fd1; width:18px;"></i> <a href="https://www.linkedin.com/in/mahyar-lasemi-396813220/" target="_blank" style="color:#0b2e35; font-weight:500;">linkedin.com/in/mahyar-lasemi</a></span>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <footer>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/mahyar-lasemi-396813220/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.researchgate.net/profile/Mahyar-Lasemi" target="_blank"><i class="fab fa-researchgate"></i></a>
+                <a href="mailto:Mahyar.lasemi@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Mahyar Lasemi Imeni. Built with <span class="footer-heart"><i class="fas fa-heart"></i></span> and optimized for hydrogen.</p>
+        </footer>
+
+    </div>
+
+    <!-- ===== SIMPLE SCRIPT ===== -->
+    <script>
+        // Smooth nav highlight and scroll
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                document.querySelectorAll('nav a').forEach(l => l.style.color = '');
+                this.style.color = '#7fc4ec';
+            });
+        });
+
+        // Console welcome
+        console.log('Welcome! Mahyar Lasemi Imeni — Hydrogen & Renewable Energy Systems Engineer');
+    </script>
+
+</body>
+</html>
